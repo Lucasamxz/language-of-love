@@ -1,0 +1,26 @@
+Language of Love - rosa 3D feita de "eu te amo" em 117 idiomas
+
+COMO RODAR (precisa do Node.js instalado)
+  npm install
+  npm run dev
+
+O Vite abre sozinho o navegador em http://localhost:5173
+
+OUTROS COMANDOS
+  npm run build     gera a versao final na pasta dist
+  npm run preview   abre a versao do build
+
+ARQUIVOS
+index.html                  estrutura da pagina
+src/main.js                 renderizador, camera (KEYS), linha do tempo, play/pause
+src/languageData.js         lista dos 117 idiomas e frases
+src/petalCoordinates.js     atlas de texto e posicao de cada palavra em petala, caule e folha
+src/wordShaders.js          shaders GLSL (formato das petalas, abertura, glitch)
+src/utils.js                funcoes auxiliares e constantes (22186 frases, 29 s)
+src/style.css               visual
+
+CONTROLES
+  arrastar com o mouse (ou dedo)  gira a camera ao redor da rosa
+  roda do mouse / pinca           zoom
+  duplo clique                    volta a camera ao normal
+  clique simples ou Espaco        pausa / continua

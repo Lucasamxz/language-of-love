@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Language of love</title>
+<meta name="description" content="A 3D rose built from 22,186 tiny words, each one 'I love you' in one of 117 languages. It plays as a 29 second animation: the words fly in and form a bud, the bloom opens, the camera dives through the petals and down the stem, then it fades to a quote. A code editor below types out the language list. Also known as the I love you rose, word cloud flower, Three.js text particle sculpture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap">
+</head>
+<body>
+<main class="phone" id="phone">
+  <header class="chrome">
+    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="title">Language_of_Love — Three.js</span>
+    <span class="host">localhost:5173</span>
+  </header>
+
+  <section class="viewport" id="vp" aria-label="A rose made of the words I love you in 117 languages">
+    <canvas id="gl"></canvas>
+    <div class="hud" aria-live="off">
+      <div class="lab">sentences</div>
+      <div class="num"><b id="sent">0</b><span id="sentTotal">/ 22,186</span></div>
+      <div class="lab">languages</div>
+      <div class="num"><b id="langs">0</b><span id="langTotal">/ 117</span></div>
+    </div>
+    <div class="veil" id="veil"></div>
+    <blockquote class="quote" id="quote">Love has no language,<br>yet every language knows how to express it.</blockquote>
+    <button class="replay" id="replay" type="button" aria-label="Play again">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+    </button>
+    <div class="hint on" id="hint">arraste para girar · roda do mouse para zoom · duplo clique reseta</div>
+    <div class="paused" id="paused">paused · tap to play</div>
+    <div class="progress"><i id="bar"></i></div>
+  </section>
+
+  <div class="legend" aria-hidden="true">
+    <span data-p="bud" class="on">bud</span>
+    <span data-p="stem">stem</span>
+    <span data-p="bloom">bloom</span>
+    <span data-p="quote">quote</span>
+    <time id="clock">00:00</time>
+  </div>
+
+</main>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
